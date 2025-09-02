@@ -1,0 +1,7 @@
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|1| 8/27/25  | brainstormed project ideas and connected with potential teammates  | IC | 30 |
+|1| 8/29/25  | finalized idea, direction, and main goals for project| OC | 45 |
+|1| 8/30/25  | finalized app name and tech stack choices | OC | 30 |
+|1| 8/31/25  | started drafting wireframes in Figma | OC | 30 |
+|1| 9/02/25  | worked on project abstract  | OC | 30 |
