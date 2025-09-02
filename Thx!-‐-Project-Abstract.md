@@ -5,7 +5,7 @@ College students are talented — and busy. Many offer valuable skills as side h
 
 Whether you’re looking for a quick trim before formal or want to support your classmate’s art commissions, **Thx!** makes it easy to connect, schedule, and say _thanks_.
 
-## ✨ Key Features
+## Key Features
 * Mobile-friendly interface for browsing, booking, and managing services on the go
 * .edu-only login to ensure a trusted, campus-exclusive community
 * Service Listings Directory with categories (e.g., Haircuts, Nails, Tutoring), pricing, bios, availability, and portfolios
@@ -13,7 +13,7 @@ Whether you’re looking for a quick trim before formal or want to support your 
 * Built-in messaging for easy coordination between students
 * Location-based filtering to find services near your dorm or favorite campus spot
 
-## 🛠️ Tech Stack
+## Tech Stack
 * Frontend: React Native
 * Backend: Firebase or Express.js + Node
 * Auth: Google OAuth w/ .edu domain filtering
