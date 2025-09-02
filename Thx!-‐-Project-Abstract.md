@@ -17,5 +17,4 @@ Whether you’re looking for a quick trim before formal or want to support your 
 * Frontend: React Native
 * Backend: Firebase or Express.js + Node
 * Auth: Google OAuth w/ .edu domain filtering
-* Database: Firestore / MongoDB
 * Design: Figma wireframes → component system
