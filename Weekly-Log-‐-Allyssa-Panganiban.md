@@ -5,3 +5,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |1| 8/29/25  | brainstormed potential idea names, discussed tech stack for frontend/backend/DB  | IC | 35 |
 |1| 8/31/25  | started creating wireframe in Figma to visualize app layout and user flow  | OC | 35 |
 |1| 9/02/25  | worked on project abstract  | OC | 40 |
+|1| 9/03/25  | created user stories with teammates  | IC | 30 |
