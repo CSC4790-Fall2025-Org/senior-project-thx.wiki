@@ -8,5 +8,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/3/25  | drafted user stories | IC & OC | 30 |
 |2| 9/5/25  | fixed abstract according to feedback | OC | 10 |
 |2| 9/5/25  | conducted group meeting 1 | OC | 60 |
-|2| 9/5/25  | updated kanban board Release 1 tasks | OC | 60 |
+|2| 9/5/25  | updated kanban board Release 1 tasks | OC | 30 |
 
