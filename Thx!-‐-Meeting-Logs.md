@@ -7,7 +7,7 @@ All team meetings will be recorded here, including key details, location, attend
 ## 📅 Meeting 1 – Kickoff & Ground Rules
 
 **Date:** Friday, 09/05/2025  
-**Time:** 30 min  
+**Time:** 60 min  
 **Location:** Corr Lounge  
 **Attendees:** Abby, Allyssa, Mya, Rachel (everyone)
 
