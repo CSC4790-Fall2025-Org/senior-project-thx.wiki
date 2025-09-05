@@ -1,4 +1,4 @@
-# Thx! – Team Ground Rules & Expectations
+# 🤝 Thx! – Team Ground Rules & Expectations
 
 ## Communication
 - We'll primarily communicate via **Instagram group chat** for quick check-ins and updates.
