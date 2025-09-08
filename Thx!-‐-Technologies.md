@@ -10,7 +10,9 @@ Building the Backend with Django and Django Rest Framework (DRF): https://www.yo
 Firebase 
 Auth: Google OAuth w/ .edu domain filtering 
 ## Tutorials
-React Native Firebase: https://rnfirebase.io/auth/usage
+React Native Authentication: 
+* https://rnfirebase.io/auth/usage
+* https://www.youtube.com/watch?v=ONAVmsGW6-M
 
 # UI/UX Design
 Figma
