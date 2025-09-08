@@ -6,6 +6,7 @@ Building the Backend with Django and Django Rest Framework (DRF): https://www.yo
 
 # Database: Firebase 
 Auth: Google OAuth w/ .edu domain filtering 
+
 React Native Authentication: 
 * https://rnfirebase.io/auth/usage
 * https://www.youtube.com/watch?v=ONAVmsGW6-M
