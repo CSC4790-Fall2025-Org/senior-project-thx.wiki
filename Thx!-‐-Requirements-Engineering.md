@@ -1,5 +1,3 @@
-# *Thx!* - Requirements Engineering
-
 This page outlines the key users, user stories, and system requirements (both functional and non-functional) that define the foundation of the *Thx!* mobile platform. It also includes a link to our high-fidelity wireframes in Figma.
 
 ---
