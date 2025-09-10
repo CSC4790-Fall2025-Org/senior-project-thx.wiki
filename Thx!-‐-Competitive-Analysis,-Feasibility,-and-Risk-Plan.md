@@ -24,7 +24,13 @@ This document outlines our competitor research, technology feasibility, risk pla
 
 ## Feasibility Evaluation
 
-Feasibility was evaluated based on available technologies, documentation support, and team familiarity with tools.
+We’ve found that Thx! will be a feasible project based on the following: 
+
+* Existing Products: Mobile apps such as Fiverr and TaskRabbit that are similar in functionality prove that the project idea is technically feasible and has demand. 
+
+* Tech Stack: All of our team members have experience with React Native, and some have worked with Firebase previously, which makes the implementation practical according to our skills. We would be able to allocate more time learning Django, which is an unfamiliar framework to the team.  
+
+* Third-party Dependencies: Our app will not rely on any third-party APIs for payment or data-sourcing, so we do not have to be concerned about following regulations or handling data.  
 
 ---
 
@@ -35,7 +41,6 @@ Feasibility was evaluated based on available technologies, documentation support
 | Feature scope creep | Overwhelm team and delay MVP | Set firm MVP goals early; log extras for v2 |
 | No-shows or unreliable users | Degrades trust in platform | Add reminders, cancellation policy, and optional ratings |
 | Data security issues | Loss of trust or data breach | Use Firebase rules, HTTPS, auth-based access |
-| Unfamiliar APIs | Time-consuming bugs | Assign APIs early and prototype during Release 1 |
 | Low initial adoption | Hard to validate | Soft launch via word of mouth |
 | Unable to handle high volume of users | Slow app response/crashes | Optimize database that is scalable/auto-scales |
 
@@ -44,11 +49,17 @@ Feasibility was evaluated based on available technologies, documentation support
 ## Scope
 
 **Within Scope**
-- Creating listings  
-- Displaying and filtering listings  
-- Scheduling and managing bookings  
-- In-app messaging  
+- Creating, displaying, and filtering listings  
+- Scheduling and managing bookings 
+- Service categories & tags 
+- Favorites or saved services 
+- Search bar with keywords 
+- In-app messaging 
+- Basic profile management 
 
 **Out of Scope**
-- Using Villanova’s SSO for authentication  
-- Sending and receiving payments within the app  
+- Villanova SSO integration 
+- Payment processing 
+- Rating/review system 
+- Third-party integrations for external tools like Zoom or Venmo 
+- Complex calendar integrations with Google/Outlook real-time sync 
