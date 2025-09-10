@@ -8,3 +8,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |1| 9/03/25  | share ideas with the buddy team  | IC | 10 |
 |1| 9/03/25  | drafted user stories  | IC | 30 |
 |1| 9/05/25  | weekly meeting: created the guidelines  | OC | 60 |
+|1| 9/07/25  | refined the user stories  | OC | 30 |
