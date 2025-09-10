@@ -10,3 +10,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/05/25  | weekly meeting 1: created team expectations and updated team meeting log | OC | 60 |
 |2| 9/05/25  | updated kanban board (release 1 tasks) | OC | 30 |
 |3| 9/08/25  | discussed entire user app flow with teammates | IC | 45 |
+|3| 9/09/25  | created requirements engineering and feasibility/risk wiki, worked on Figma wireframe | IC | 45 |
+
