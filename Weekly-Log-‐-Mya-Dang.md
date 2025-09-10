@@ -9,3 +9,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |1| 9/03/25  | drafted user stories  | IC | 30 |
 |1| 9/05/25  | weekly meeting: created the guidelines  | OC | 60 |
 |1| 9/07/25  | refined the user stories  | OC | 30 |
+|1| 9/09/25  | refined in and out of scope | OC | 30 |
