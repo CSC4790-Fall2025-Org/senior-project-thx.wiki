@@ -11,3 +11,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/5/25 | Added user stories into the kanban board | OC | 10 |
 |3| 9/8/25 | Created Model sketch and determined our scope & Designated figma screen design | IC | 45 |
 |3| 9/9/25 | Worked + Finished Home Screen Design | OC | 60 |
+|3| 9/12/25 | Finished the Booking Screen Design + Cloned Repository + Started Home Screen JavaScript | OC | 45 |
+|4| 9/12/25 | Finished organizing Figma file, worked on Presentation | IC | 45 |
+|4| 9/12/25 | Had our weekly meeting to discuss presentation and designated Front End Screen | OC | 60 |
