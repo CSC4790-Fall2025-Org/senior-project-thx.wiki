@@ -15,3 +15,15 @@ All team meetings will be recorded here, including key details, location, attend
 - Finalized and posted **Project Abstract** and **Purpose** to wiki
 - Discussed and wrote out **Team Ground Rules & Expectations**
 - Set communication norms, meeting times, and how we'll handle conflicts/contributions
+
+## 📅 Meeting 2 – Release 1 & Demo Wrap-Up
+
+**Date:** Friday, 09/12/2025  
+**Time:** 60 min  
+**Location:** Corr Lounge  
+**Attendees:** Abby, Allyssa, Mya, Rachel (everyone)
+
+**Discussion Summary:**
+- Discussed feature details in Figma wireframing and design choices
+- Decided Release 1 Demo slide topics and designated slides to each person
+- Elected speakers for Demo presentation
