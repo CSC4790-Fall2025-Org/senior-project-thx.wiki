@@ -34,13 +34,18 @@ Responsible for app **security**, **scalability**, and **availability**. They ma
 | 10 | As a student using the app, I want my appointment details and booking history to remain private and protected, so that I can trust the platform with my personal information. | NFR – Data Privacy/Security |
 | 11 | As a system administrator, I want the app to support thousands of concurrent users, so that the experience remains smooth as the student community expands. | NFR – Scalability |
 
+*FR = Functional Requirement*  
+*NFR = Non-Functional Requirement*
+
 ---
 
 ## Design Artifact: Figma Wireframes
 
 🔗 [High-Fidelity Wireframes on Figma](https://www.figma.com/design/vI1r1CKI9yk2Wzai3x4J3e/thx-?node-id=0-1&t=3KVuk2wjWkIHsEwZ-1)
 
----
+--- 
 
-*FR = Functional Requirement*  
-*NFR = Non-Functional Requirement*
+## Pre-design: Modelsketches - App Screens
+
+<img width="1640" height="950" alt="image" src="https://github.com/user-attachments/assets/4eee8a56-0962-4d3f-a7a2-078373ca65c1" />
+
