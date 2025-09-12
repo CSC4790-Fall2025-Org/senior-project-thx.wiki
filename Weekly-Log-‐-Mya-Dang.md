@@ -11,6 +11,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/07/25  | refined the user stories and tech stack choices  | OC | 30 |
 |3| 9/08/25  | discussed and finalized the functional workflows and primary components | IC | 30 |
 |3| 9/09/25  | refined scope, competitive analysis, feasibility, and risk plan | OC | 30 |
-|3| 9/10/25  | worked on the Figma prototype and resolved design ambiguities  | IC & OC | 60 |
+|3| 9/10/25  | worked on the Figma prototype (profile, add & edit services) and resolved design ambiguities  | IC & OC | 60 |
 |3| 9/11/25  | outlined release 1 presentation  | OC | 30 |
 |3| 9/11/25  | worked on development environment setup  | OC | 30 |
+|3| 9/12/25  | refined Figma screens & added required components | IC | 50 |
+|3| 9/12/25  | weekly meeting: assigned and worked on presentation slides | OC | 60 |
