@@ -12,3 +12,4 @@ React Native Authentication:
 * https://www.youtube.com/watch?v=ONAVmsGW6-M
 
 # UI/UX Design: Figma
+* Link: https://www.figma.com/design/vI1r1CKI9yk2Wzai3x4J3e/thx-?node-id=0-1&t=uzYo4CsnG6yV5gJX-1
