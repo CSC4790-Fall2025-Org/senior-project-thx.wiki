@@ -13,10 +13,7 @@ Students who interact with the app to either **offer services** or **book servic
 - **b. Student Providers (Freelancers / Side Hustlers):**  
   Students offering services such as nails, haircuts, or music lessons. They want visibility, secure payment options, and scheduling tools to monetize their skills.
 
-### 2. Campus Stakeholder
-University affiliates who care about maintaining a safe student-only environment, aligning listings with campus policies, and potentially supporting promotion of the app.
-
-### 3. System Administrator
+### 2. System Administrator
 Responsible for app **security**, **scalability**, and **availability**. They manage uptime, enforce `.edu` access control, and ensure data privacy during peak usage.
 
 ---
