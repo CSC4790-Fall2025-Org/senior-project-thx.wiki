@@ -60,6 +60,6 @@ We’ve found that Thx! will be a feasible project based on the following:
 **Out of Scope**
 - Villanova SSO integration 
 - Payment processing 
-- Rating/review system 
+- Text review system 
 - Third-party integrations for external tools like Zoom or Venmo 
 - Complex calendar integrations with Google/Outlook real-time sync 
