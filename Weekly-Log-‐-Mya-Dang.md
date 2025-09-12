@@ -13,3 +13,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/09/25  | refined scope, competitive analysis, feasibility, and risk plan | OC | 30 |
 |3| 9/10/25  | worked on the Figma prototype and resolved design ambiguities  | IC & OC | 60 |
 |3| 9/11/25  | outlined release 1 presentation  | OC | 30 |
+|3| 9/11/25  | worked on development environment setup  | OC | 30 |
