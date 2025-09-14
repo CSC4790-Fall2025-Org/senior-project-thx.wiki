@@ -14,3 +14,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/12/25 | Finished the Booking Screen Design + Cloned Repository + Started Home Screen JavaScript | OC | 45 |
 |3| 9/12/25 | Finished organizing Figma file, worked on Presentation | IC | 45 |
 |3| 9/12/25 | Had our weekly meeting to discuss presentation and designated Front End Screen | OC | 60 |
+|3| 9/14/25 | Finished designing the Messages Screen, worked on Presentation | OC | 65 |
