@@ -16,3 +16,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/11/25  | worked on development environment setup  | OC | 30 |
 |3| 9/12/25  | refined Figma screens & added required components | IC | 50 |
 |3| 9/12/25  | weekly meeting: assigned and worked on presentation slides | OC | 60 |
+|3| 9/14/25  | finalized release 1 presentation | OC | 30 |
