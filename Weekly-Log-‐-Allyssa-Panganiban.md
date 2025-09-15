@@ -13,4 +13,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/09/25  | created requirements engineering and feasibility/risk wiki, worked on Figma wireframe | OC | 60 |
 |3| 9/09/25  | finished my part for wireframe | IC | 40 |
 |3| 9/12/25  | worked on release 1 presentation | IC | 50 |
+|3| 9/13/25  | worked on release 1 presentation, finished release 1 deliverables | OC | 60 |
+|3| 9/15/25  | started app: worked on saved page | OC | 45 |
+
 
