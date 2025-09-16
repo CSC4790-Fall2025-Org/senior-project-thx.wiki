@@ -1,5 +1,9 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|3| 9/14/25  | setting up local clone of repo, installing dependencies, researching for .gitignore additions | OC | 30 |
+|3| 9/12/25  | conducted group meeting 2 | OC | 60 |
+|3| 9/12/25  | worked on presentation slides, reviewed R1 wiki needs | IC | 40 |
+|3| 9/11/25  | edited presentation slides | OC | 20 |
 |3| 9/10/25  | feasibility write-up and updating wiki | OC | 45 |
 |3| 9/10/25  | discussing Figma & editing R1 documentation | IC | 40 |
 |3| 9/10/25  | creating assigned Figma screens | OC | 60 |
