@@ -3,6 +3,8 @@ Mobile apps with React Native and Django Rest Framework: https://www.youtube.com
 
 # Backend: Django (Python)
 Building the Backend with Django and Django Rest Framework (DRF): https://www.youtube.com/watch?v=19os47TsasY
+Learn Django in 20 Minutes!!: https://www.youtube.com/watch?v=nGIg40xs9e4
+https://docs.djangoproject.com/en/5.2/
 
 # Database: Firebase 
 Auth: Google OAuth w/ .edu domain filtering 
