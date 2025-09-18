@@ -1,5 +1,10 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|4| 9/18/25  | working on React Native components | OC | 40 |
+|4| 9/17/25  | designing marketecture | OC | 45 |
+|4| 9/17/25  | release 1 retrospective and sprint planning | IC | 30 |
+|4| 9/16/25  | watching React Native tutorials & taking notes | OC | 45 |
+|4| 9/15/25  | watching Django tutorials & taking notes | OC | 60 |
 |3| 9/14/25  | setting up local clone of repo, installing dependencies, researching for .gitignore additions | OC | 30 |
 |3| 9/12/25  | conducted group meeting 2 | OC | 60 |
 |3| 9/12/25  | worked on presentation slides, reviewed R1 wiki needs | IC | 40 |
