@@ -21,3 +21,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/17/25  | discussed release 1 retrospective and assigned code development tasks | IC | 30 |
 |4| 9/17/25  | refined the scope and screen components | OC | 30 |
 |4| 9/17/25  | worked on AddServices and EditServices front-end | OC | 60 |
+|4| 9/18/25  | worked on Booking Information front-end | OC | 60 |
