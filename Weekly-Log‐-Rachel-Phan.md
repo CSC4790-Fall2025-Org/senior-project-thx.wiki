@@ -17,3 +17,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/14/25 | Finished designing the Messages Screen, worked on Presentation | OC | 65 |
 |4| 9/17/25 | Adjusted the app scope + Reassigned front end screens & tasks | IC | 45 |
 |4| 9/18/25 | Created test screen for simple navigation of all screen + Created Home Screen Front End | OC | 150 |
+|4| 9/19/25 | Resolved Git merge | IC | 45 |
+|4| 9/19/25 | Finished Home + ServiceInfo front end + Had weekly meeting to discuss app components + scope  | OC | 240 |
