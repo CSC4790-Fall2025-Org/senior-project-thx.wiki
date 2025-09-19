@@ -1,5 +1,8 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|4| 9/19/25  | implementing components into front-end | OC | 240 |
+|4| 9/19/25  | held group meeting 3 | OC | 60 |
+|4| 9/19/25  | discussing GitHub complications | IC | 15 |
 |4| 9/18/25  | working on React Native components | OC | 40 |
 |4| 9/17/25  | designing marketecture | OC | 45 |
 |4| 9/17/25  | release 1 retrospective and sprint planning | IC | 30 |
