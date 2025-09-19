@@ -27,3 +27,15 @@ All team meetings will be recorded here, including key details, location, attend
 - Discussed feature details in Figma wireframing and design choices
 - Decided Release 1 Demo slide topics and designated slides to each person
 - Elected speakers for Demo presentation
+
+## 📅 Meeting 3 – Release 2 & Code Implementation
+
+**Date:** Friday, 09/19/2025  
+**Time:** 60 min  
+**Location:** Corr Lounge  
+**Attendees:** Abby, Allyssa, Mya, Rachel (everyone)
+
+**Discussion Summary:**
+- Discussed PRs and resolved merge conflicts
+- Chose to pivot to Django-only backend, discussed implications
+- Reconsidered app scope & necessary features
