@@ -23,5 +23,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/17/25  | worked on AddServices and EditServices front-end | OC | 60 |
 |4| 9/18/25  | worked on Booking Information front-end | OC | 60 |
 |4| 9/18/25  | reviewed pull requests | OC | 30 |
-|5| 9/19/25  | weekly meeting: reviewed all the screens and merge conflicts | OC | 60 |
-|5| 9/20/25  | set up the Django local backend | OC | 60 |
+|4| 9/19/25  | weekly meeting: reviewed all the screens and merge conflicts | OC | 60 |
+|4| 9/20/25  | set up the Django local backend | OC | 60 |
