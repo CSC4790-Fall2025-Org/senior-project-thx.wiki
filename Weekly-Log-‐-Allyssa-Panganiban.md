@@ -17,6 +17,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/15/25  | started app: worked on saved page | OC | 45 |
 |4| 9/17/25  | added Sprint 4/Release 2 to kanban, discussed Release 1 Retrospective and discussed scope/plan for Release 2 | IC | 35 |
 |4| 9/18/25  | updating AppStyles, creating BookingCard + ServiceCard components, creating Profile screen front-end | OC | 100 |
+|4| 9/19/25  | working on Profile + MyBookings screen front-end | OC | 80 |
+|4| 9/20/25  | working on Profile + MyBookings screen front-end, updating Booking + ServiceCard components| OC | 75 |
+
 
 
 
