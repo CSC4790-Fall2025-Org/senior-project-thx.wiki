@@ -6,4 +6,5 @@ Many students on campus offer unique skills as side hustles, but we’ve found t
 No matter the service provided, Thx! helps handle everything up to that final exchange of _thanks_.  
 
 
-Note: Abstract reviewed 9/22/2025
+
+_Note: Abstract reviewed 9/22/2025_
