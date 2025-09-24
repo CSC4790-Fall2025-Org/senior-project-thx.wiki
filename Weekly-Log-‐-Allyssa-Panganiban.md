@@ -19,6 +19,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/18/25  | updating AppStyles, creating BookingCard + ServiceCard components, creating Profile screen front-end | OC | 100 |
 |4| 9/19/25  | working on Profile + MyBookings screen front-end | OC | 80 |
 |4| 9/20/25  | working on Profile + MyBookings screen front-end, updating Booking + ServiceCard components| OC | 75 |
+|5| 9/20/25  | added navbar to Profile + MyBookings screen, worked on Release 2 Presentation | IC | 40 |
 
 
 
