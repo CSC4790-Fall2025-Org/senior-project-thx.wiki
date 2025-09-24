@@ -1,5 +1,9 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|5| 9/24/25  | fixing errors and publishing PR | OC | 40 |
+|5| 9/24/25  | figuring out merging local changes with recently pulled PR | IC | 50 |
+|5| 9/23/25  | troubleshooting Expo Go network problems | OC | 30 |
+|5| 9/22/25  | buddy team demo, working on code | IC | 40 |
 |4| 9/19/25  | implementing components into front-end | OC | 240 |
 |4| 9/19/25  | held group meeting 3 | OC | 60 |
 |4| 9/19/25  | discussing GitHub complications | IC | 15 |
