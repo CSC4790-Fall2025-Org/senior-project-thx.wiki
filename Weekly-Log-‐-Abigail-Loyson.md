@@ -1,5 +1,6 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|5| 9/25/25  | installing backend dependencies, sketching ER diagram | OC | 50 |
 |5| 9/24/25  | fixing errors and publishing PR | OC | 40 |
 |5| 9/24/25  | figuring out merging local changes with recently pulled PR | IC | 50 |
 |5| 9/23/25  | troubleshooting Expo Go network problems | OC | 30 |
