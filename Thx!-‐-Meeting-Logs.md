@@ -39,3 +39,15 @@ All team meetings will be recorded here, including key details, location, attend
 - Discussed PRs and resolved merge conflicts
 - Chose to pivot to Django-only backend, discussed implications
 - Reconsidered app scope & necessary features
+
+## 📅 Meeting 4 – Release 2 Finishing Frontend and Starting Backend
+
+**Date:** Friday, 09/26/2025  
+**Time:** 60 min  
+**Location:** Corr Lounge
+**Attendees:** Abby, Allyssa, Mya, Rachel (everyone)
+
+**Discussion Summary:**
+- Discussed necessary backend tasks and assigned to each member
+- Finalized database schema/ER diagram
+- Assessed frontend and needed changes/additions
