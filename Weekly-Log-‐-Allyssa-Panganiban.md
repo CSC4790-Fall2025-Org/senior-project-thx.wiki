@@ -20,6 +20,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/19/25  | working on Profile + MyBookings screen front-end | OC | 80 |
 |4| 9/20/25  | working on Profile + MyBookings screen front-end, updating Booking + ServiceCard components| OC | 75 |
 |5| 9/20/25  | added navbar to Profile + MyBookings screen, worked on Release 2 Presentation | IC | 40 |
+|5| 9/22/25  | worked on Release 2 presentation | IC | 25 |
+|5| 9/24/25  | downloaded django + reviewed doc, worked on Release 2 presentation | IC | 45 |
+
 
 
 
