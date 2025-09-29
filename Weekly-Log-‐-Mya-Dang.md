@@ -28,4 +28,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/22/25  | demo to buddy team; restructured the project with react native & django folders | IC | 50 |
 |5| 9/24/25  | research on the backend structure for Profile <-> Add/Edit Services | OC | 60 |
 |5| 9/25/25  | research on the backend structure for ServiceList <-> ServiceDetails <-> Booking | OC | 60 |
-|5| 9/26/25  | weekly meeting | OC | 60 |
+|5| 9/26/25  | weekly meeting: finalized database and relationships, assigned tasks for backend development | OC | 60 |
