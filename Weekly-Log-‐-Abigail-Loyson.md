@@ -1,5 +1,8 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|5| 9/28/25  | making ER diagram on lucidchart | OC | 30 |
+|5| 9/26/25  | held group meeting 4 | OC | 60 |
+|5| 9/26/25  | discussing database schema, working on backend | IC | 45 |
 |5| 9/25/25  | installing backend dependencies, sketching ER diagram | OC | 50 |
 |5| 9/24/25  | fixing errors and publishing PR | OC | 40 |
 |5| 9/24/25  | figuring out merging local changes with recently pulled PR | IC | 50 |
