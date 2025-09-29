@@ -20,3 +20,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/19/25 | Resolved Git merge | IC | 15 |
 |4| 9/19/25 | Finished Home + ServiceInfo front end + Had weekly meeting to discuss app components + scope  | OC | 240 |
 |4| 9/20/25 | Created/Finished Login + SignUp front end| OC | 80 |
+|5| 9/22/25 | Met with Buddy Team, checked if front end worked on everyone's devices| IC | 45 |
+|5| 9/24/25 | Pulled backend setup, installed dependencies, and researched how Django worked| IC | 45 |
+|5| 9/26/25 | Discussed backend componenents and distributed backend tasks| IC | 45 |
+|5| 9/26/25 | Had our weekly meeting to further discuss and work on backend | IC | 60 |
+|5| 9/28/25 | Worked on authentication and connection to front end (Login + Sign Up| OC | 150 |
+
