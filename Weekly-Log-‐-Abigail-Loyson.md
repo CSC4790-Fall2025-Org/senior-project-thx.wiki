@@ -1,11 +1,11 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
-|5| 10/5/25  | finished slides and practiced release 2 demo | OC | 60 |
-|5| 10/3/25  | held group meeting 5 | OC | 60 |
-|5| 10/2/25  | calculating sprint velocity & writing wiki | OC | 40 |
-|5| 10/1/25  | reviewing release 2 documentation, updating marketecture | IC | 40 |
-|5| 9/30/25  | troubleshooting django admin problems + migrations | OC | 60 |
-|5| 9/29/25  | buddy team demo, worked on database implementation | IC | 40 |
+|6| 10/5/25  | finished slides and practiced release 2 demo | OC | 60 |
+|6| 10/3/25  | held group meeting 5 | OC | 60 |
+|6| 10/2/25  | calculating sprint velocity & writing wiki | OC | 40 |
+|6| 10/1/25  | reviewing release 2 documentation, updating marketecture | IC | 40 |
+|6| 9/30/25  | troubleshooting django admin problems + migrations | OC | 60 |
+|6| 9/29/25  | buddy team demo, worked on database implementation | IC | 40 |
 |5| 9/28/25  | making ER diagram on lucidchart | OC | 30 |
 |5| 9/26/25  | held group meeting 4 | OC | 60 |
 |5| 9/26/25  | discussing database schema, working on backend | IC | 45 |
