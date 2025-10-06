@@ -40,7 +40,7 @@ All team meetings will be recorded here, including key details, location, attend
 - Chose to pivot to Django-only backend, discussed implications
 - Reconsidered app scope & necessary features
 
-## 📅 Meeting 4 – Release 2 Finishing Frontend and Starting Backend
+## 📅 Meeting 4 – Release 2 Finishing Frontend & Starting Backend
 
 **Date:** Friday, 09/26/2025  
 **Time:** 60 min  
@@ -52,7 +52,7 @@ All team meetings will be recorded here, including key details, location, attend
 - Finalized database schema/ER diagram
 - Assessed frontend and needed changes/additions
 
-## 📅 Meeting 5 – Release 2 Presentation + Release 3 Goals
+## 📅 Meeting 5 – Release 2 Presentation & Release 3 Goals
 
 **Date:** Friday, 10/3/2025  
 **Time:** 60 min  
