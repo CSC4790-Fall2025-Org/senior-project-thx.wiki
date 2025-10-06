@@ -25,4 +25,13 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/26/25 | Discussed backend componenents and distributed backend tasks| IC | 45 |
 |5| 9/26/25 | Had our weekly meeting to further discuss and work on backend | IC | 60 |
 |5| 9/28/25 | Worked on authentication and connection to front end (Login + Sign Up| OC | 150 |
+|6| 9/29/25 | Met with buddy team, clarified some logistics behind user auth + backend| IC | 45 |
+|6| 10/01/25 | Worked on authentication | IC | 45 |
+|6| 10/01/25 | Worked on authentication + Discussed release 2 presentation| IC | 45 |
+|6| 10/03/25 | Had our weekly meeting, discussed Release 3 goals, worked on authentication| OC | 60 |
+|6| 10/05/25 |Worked on and Finished Authentication for login and sign up| IC | 300 |
+|6| 10/05/25 |Corrupted Rachel-branch, had to delete and make a new branch + reconfigured everything| OC | 40 |
+
+
+
 
