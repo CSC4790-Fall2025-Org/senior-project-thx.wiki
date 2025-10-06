@@ -26,7 +26,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/26/25  | worked on UI improvements | OC | 60 |
 |6| 9/29/25  | worked on UI improvements, implemented database | IC | 45 |
 |6| 10/1/25  | reviewed django documentation + worked on Release 2 presentation | IC | 50 |
+|6| 10/1/25  | reviewed django documentation + worked on backend | OC | 75 |
 |6| 10/3/25  | had weekly meeting, discussed Release 3 goals + worked on Release 2 presentation | OC | 60 |
+|6| 10/5/25  | finished Release 2 presentation | OC | 35 |
+
 
 
 
