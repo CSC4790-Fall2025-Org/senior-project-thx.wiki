@@ -33,8 +33,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 9/29/25  | worked on ServiceSerializer, AvailabilitySerializer, UserMeSerializer | OC | 60 |
 |6| 10/1/25  | worked on ProfileMeView: GET /api/profile/me/, PATCH /api/profile/me/ & API testing | OC | 60 |
 |6| 10/3/25  | worked on ServiceViewSet: POST /api/services/, GET /api/services/{id}/, PATCH  /api/services/{id}/, DELETE /api/services/{id}/ & API testing| OC | 60 |
-|6| 10/4/25  | connected the backend to frontend and refined UI components | OC | 60 |
-|6| 10/5/25  | updated the Release 2 presentation with demo for Profile <-> Add/Edit Services | OC | 60 |
+|6| 10/4/25  | connected the Django backend to React Native frontend | OC | 60 |
+|6| 10/5/25  | refined UI components and updated the Release 2 presentation with demo for Profile <-> Add/Edit Services | OC | 60 |
 
 
 
