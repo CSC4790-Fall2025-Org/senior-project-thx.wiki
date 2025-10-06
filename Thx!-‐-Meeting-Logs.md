@@ -44,7 +44,7 @@ All team meetings will be recorded here, including key details, location, attend
 
 **Date:** Friday, 09/26/2025  
 **Time:** 60 min  
-**Location:** Corr Lounge
+**Location:** Corr Lounge   
 **Attendees:** Abby, Allyssa, Mya, Rachel (everyone)
 
 **Discussion Summary:**
@@ -56,7 +56,7 @@ All team meetings will be recorded here, including key details, location, attend
 
 **Date:** Friday, 10/3/2025  
 **Time:** 60 min  
-**Location:** Corr Lounge
+**Location:** Video Call   
 **Attendees:** Abby, Allyssa, Mya, Rachel (everyone)
 
 **Discussion Summary:**
