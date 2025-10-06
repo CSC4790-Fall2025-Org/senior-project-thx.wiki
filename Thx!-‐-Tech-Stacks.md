@@ -8,12 +8,9 @@ Learn Django in 20 Minutes!!: https://www.youtube.com/watch?v=nGIg40xs9e4
 
 https://docs.djangoproject.com/en/5.2/
 
-# Database: Firebase 
-Auth: Google OAuth w/ .edu domain filtering 
+Database: https://docs.djangoproject.com/en/5.2/ref/databases/#sqlite-notes
 
-React Native Authentication: 
-* https://rnfirebase.io/auth/usage
-* https://www.youtube.com/watch?v=ONAVmsGW6-M
+Authentication: https://docs.djangoproject.com/en/5.2/topics/auth/
 
 # UI/UX Design: Figma
 * Link: https://www.figma.com/design/vI1r1CKI9yk2Wzai3x4J3e/thx-?node-id=0-1&t=uzYo4CsnG6yV5gJX-1
