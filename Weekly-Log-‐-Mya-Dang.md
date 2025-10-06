@@ -30,3 +30,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/25/25  | research on the backend structure for ServiceList <-> ServiceDetails <-> Booking | OC | 60 |
 |5| 9/26/25  | weekly meeting: finalized database and relationships, assigned tasks for backend development | OC | 60 |
 |5| 9/28/25  | worked on the list of API calls between screens | OC | 60 |
+|6| 9/29/25  | worked on ServiceSerializer, AvailabilitySerializer, UserMeSerializer | OC | 60 |
+|6| 10/1/25  | worked on ProfileMeView: GET /api/profile/me/, PATCH /api/profile/me/ & API testing | OC | 60 |
+|6| 10/3/25  | worked on ServiceViewSet: POST /api/services/, GET /api/services/{id}/, PATCH  /api/services/{id}/, DELETE /api/services/{id}/ & API testing| OC | 60 |
+|6| 10/5/25  | connected the backend to frontend and refined UI components | OC | 60 |
+
+
+
+
