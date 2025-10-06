@@ -52,7 +52,7 @@ All team meetings will be recorded here, including key details, location, attend
 - Finalized database schema/ER diagram
 - Assessed frontend and needed changes/additions
 
-## 📅 Meeting 4 – Release 2 Presentation + Release 3 Goals
+## 📅 Meeting 5 – Release 2 Presentation + Release 3 Goals
 
 **Date:** Friday, 10/3/2025  
 **Time:** 60 min  
