@@ -35,7 +35,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/3/25  | worked on ServiceViewSet: POST /api/services/, GET /api/services/{id}/, PATCH  /api/services/{id}/, DELETE /api/services/{id}/ & API testing| OC | 60 |
 |6| 10/4/25  | connected the Django backend to React Native frontend | OC | 60 |
 |6| 10/5/25  | refined UI components and updated the Release 2 presentation with demo for Profile <-> Add/Edit Services | OC | 60 |
-
+|7| 10/6/25  | updated ServiceSerializer and UserMeSerializer; worked on BookingSerializer | OC | 60 |
+|7| 10/7/25  | worked on BookingViewSet: GET /api/bookings/, POST /api/bookings/, DELETE /api/bookings/{id}/ | OC | 60 |
 
 
 
