@@ -37,7 +37,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/5/25  | refined UI components and updated the backend logic for Profile <-> Add/Edit Services | OC | 60 |
 |7| 10/6/25  | updated ServiceSerializer and UserMeSerializer; worked on BookingSerializer | OC | 60 |
 |7| 10/7/25  | worked on BookingViewSet: GET /api/bookings/, POST /api/bookings/, DELETE /api/bookings/{id}/ | OC | 60 |
-|7| 10/7/25  | refined UI components and updated the backend logic for ServiceList (Home) <-> ServiceDetails <-> Booking | OC | 60 |
+|7| 10/7/25  | updated README.md with instructions to connect backend and frontend | OC | 30 |
+|7| 10/8/25  | refined UI components and updated the backend logic for ServiceList (Home) <-> ServiceDetails <-> Booking | OC | 60 |
 
 
 
