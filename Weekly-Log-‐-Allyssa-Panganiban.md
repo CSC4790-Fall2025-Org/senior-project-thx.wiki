@@ -23,7 +23,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/22/25  | worked on Release 2 presentation | IC | 25 |
 |5| 9/24/25  | downloaded django + reviewed doc, worked on Release 2 presentation | IC | 45 |
 |5| 9/26/25  | worked on UI improvements for Profile and MyBookings screen | IC | 45 |
-|5| 9/26/25  | worked on UI improvements | OC | 60 |
+|5| 9/26/25  | worked on UI improvements, developed SavedServices front-end | OC | 60 |
 |6| 9/29/25  | worked on UI improvements, implemented database | IC | 45 |
 |6| 10/1/25  | reviewed django documentation + worked on Release 2 presentation | IC | 50 |
 |6| 10/1/25  | reviewed django documentation + worked on backend | OC | 75 |
