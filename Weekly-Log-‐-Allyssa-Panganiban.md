@@ -30,6 +30,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/3/25  | had weekly meeting, discussed Release 3 goals + worked on Release 2 presentation | OC | 60 |
 |6| 10/5/25  | finished Release 2 presentation | OC | 35 |
 |7| 10/8/25  | discussed Release 2 retrospectives, planned Release 3 tasks + objectives | IC | 35 |
+|7| 10/13/25 | worked on Image picker function: front-end + back-end connection | OC | 240 |
+
 
 
 
