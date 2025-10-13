@@ -29,8 +29,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/1/25  | reviewed django documentation + worked on backend | OC | 75 |
 |6| 10/3/25  | had weekly meeting, discussed Release 3 goals + worked on Release 2 presentation | OC | 60 |
 |6| 10/5/25  | finished Release 2 presentation | OC | 35 |
+|6| 10/6/25  | presented Release 2 presentation | OC | 10 |
 |7| 10/8/25  | discussed Release 2 retrospectives, planned Release 3 tasks + objectives | IC | 35 |
+|7| 10/10/25 | planned Release 3 tasks, researched + started Image picker function | OC | 120 |
 |7| 10/13/25 | worked on Image picker function: front-end + back-end connection | OC | 240 |
+
 
 
 
