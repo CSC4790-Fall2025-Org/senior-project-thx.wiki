@@ -10,3 +10,8 @@ This document details the types of tests conducted for our application.
 | Test Date | Pass/Fail | Notes |
 |--------------|------------|------------|
 | 10/20/2025 | Pass |  |
+
+**Test Scenario: User can book service**
+| Test Date | Pass/Fail | Notes |
+|--------------|------------|------------|
+| 10/20/2025 | Fail | Incorrect booking time |
