@@ -31,6 +31,13 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/03/25 | Had our weekly meeting, discussed Release 3 goals, worked on authentication| OC | 60 |
 |6| 10/05/25 |Worked on and Finished Authentication for login and sign up| IC | 300 |
 |6| 10/05/25 |Corrupted Rachel-branch, had to delete and make a new branch + reconfigured everything| OC | 40 |
+|7| 10/06/25 |Worked on connecting the backend authentication with Profile | OC | 60 |
+|7| 10/06/25 |Discussed, outlined, and designated tasks for further backend integration with frontend | IC | 45 |
+|7| 10/15/25 |Worked off of Mya-branch & Integrated the authentication | OC | 60 |
+|7| 10/19/25 |Fixed the authentication to store credential tokens correctly to be referenced when app reloads | OC | 180 |
+|8| 10/20/25 |Connected Profile, MyBookings, Home with backend to display information unique to the users | OC | 240 |
+
+
 
 
 
