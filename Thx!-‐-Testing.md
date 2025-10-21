@@ -7,6 +7,12 @@ This document details the types of tests conducted for our application.
 | 10/15/2025 | Fail | Token not properly stored, failed to log in after reloading app  |
 | 10/19/2025 | Pass | 200 ok, able to log in with previous credentials when reloading app  |
 
+**Test Scenario: Loading service cards on Home and MyBookings**
+| Test Date | Pass/Fail | Notes |
+|--------------|------------|------------|
+| 10/20/2025 | Fail | showing every detail but the images and provider's name |
+| 10/21/2025 | Pass |  |
+
 **Test Scenario: Database updates with each Sign Up**
 | Test Date | Pass/Fail | Notes |
 |--------------|------------|------------|
