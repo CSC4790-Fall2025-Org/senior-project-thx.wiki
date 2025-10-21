@@ -40,6 +40,12 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |7| 10/7/25  | updated README.md with instructions to connect backend and frontend | OC | 30 |
 |7| 10/8/25  | refined UI components and updated the backend logic for ServiceList (Home) <-> ServiceDetails <-> Booking | OC | 60 |
 |7| 10/8/25  | walk members through project updates and questions for assigned tasks | IC | 30 |
+|8| 10/20/25  | refined scope for release 3 | IC | 30 |
+|8| 10/20/25  | reviewed new components added for Image and Authentication | OC | 30 |
+|8| 10/21/25  | identified missing components to ensure a better user flow | OC | 30 |
+|8| 10/21/25  | reviewed new components added for Maps and My Bookings | OC | 30 |
+
+
 
 
 
