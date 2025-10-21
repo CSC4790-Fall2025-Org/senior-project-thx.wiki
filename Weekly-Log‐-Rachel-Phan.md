@@ -36,6 +36,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |7| 10/15/25 |Worked off of Mya-branch & Integrated the authentication | OC | 60 |
 |7| 10/19/25 |Fixed the authentication to store credential tokens correctly to be referenced when app reloads | OC | 180 |
 |8| 10/20/25 |Connected Profile, MyBookings, Home with backend to display information unique to the users | OC | 240 |
+|8| 10/21/25 |Corrupted and Fixed working file, reintegrated in-depth authentication with develop branch, adjusted serializers, added map | OC | 240 |
+
 
 
 
