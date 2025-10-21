@@ -22,3 +22,8 @@ This document details the types of tests conducted for our application.
 | Test Date | Pass/Fail | Notes |
 |--------------|------------|------------|
 | 10/20/2025 | Fail | Incorrect booking time |
+
+**Test Scenario: Display accurate location in maps**
+| Test Date | Pass/Fail | Notes |
+|--------------|------------|------------|
+| 10/21/2025 | Fail | Only if service provider did not type the exact location |
