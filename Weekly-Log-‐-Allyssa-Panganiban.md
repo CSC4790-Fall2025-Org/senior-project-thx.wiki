@@ -35,7 +35,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |7| 10/12/25 | worked on Image picker function: front-end + back-end connection | OC | 180 |
 |7| 10/13/25 | worked on Image picker function: back-end connection | OC | 240 |
 |8| 10/20/25 | planned Sprint 8 tasks + objectives with teammates | IC | 35 |
-|8| 10/22/25 | worked on front-end proportional sizing | IC | 35 |
+|8| 10/22/25 | revised scope, setted up authentication | IC | 35 |
 
 
 
