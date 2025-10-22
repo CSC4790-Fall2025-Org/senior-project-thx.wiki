@@ -39,6 +39,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/20/25 |Failed merge, corrupted file, worked on recovering and fixing the code | IC & OC | 210 |
 |8| 10/21/25 |Reintegrated & adjusted in-depth authentication with the develop branch + adjusted Booking, Service serializers + added map to directions + added & performed tests | OC | 240 |
 |8| 10/22/25 | Fixed myBookings to display the associated image with the service by adjusting BookingSerializer | OC | 60 |
+|8| 10/22/25 | Helped team pull my merge and adjust settings.py + Assigned new tasks | IC | 30 |
 
 
 
