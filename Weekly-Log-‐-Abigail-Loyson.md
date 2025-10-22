@@ -1,5 +1,13 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|8| 10/22/25 | fixing errors from merging new PR, redoing local backend setup | OC | 40 |
+|8| 10/22/25 | revising scope, assigning new tasks, pulling Rachel PR | IC | 40 |
+|8| 10/20/25 | helping troubleshoot Rachel PR/GitHub issues | OC | 30 |
+|8| 10/20/25 | discussing release 3 must-haves, reviewing teammates' work from Fall break | IC | 40 |
+|7| 10/10/25 | researching Django serializers + understanding Mya's code | OC | 60 |
+|7| 10/10/25 | assigning release 3 tasks | IC | 40 |
+|7| 10/8/25  | release 2 retrospective, prioritizing R3 tasks | IC | 40 |
+|7| 10/6/25  | gave release 2 demo | IC | 10 |
 |6| 10/5/25  | finished slides and practiced release 2 demo | OC | 60 |
 |6| 10/3/25  | held group meeting 5 | OC | 60 |
 |6| 10/2/25  | calculating sprint velocity & writing wiki | OC | 40 |
