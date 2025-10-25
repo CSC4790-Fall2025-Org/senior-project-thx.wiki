@@ -32,10 +32,12 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/6/25  | presented Release 2 presentation | OC | 10 |
 |7| 10/8/25  | discussed Release 2 retrospectives, planned Release 3 tasks + objectives | IC | 35 |
 |7| 10/10/25 | planned Release 3 tasks, researched + started Image picker function | OC | 120 |
-|7| 10/12/25 | worked on Image picker function: front-end + back-end connection | OC | 180 |
-|7| 10/13/25 | worked on Image picker function: back-end connection | OC | 240 |
+|7| 10/12/25 | worked on Image picker function: front-end + back-end connection (services) | OC | 180 |
+|7| 10/13/25 | worked on Image picker function: back-end connection (services) | OC | 240 |
 |8| 10/20/25 | planned Sprint 8 tasks + objectives with teammates | IC | 35 |
 |8| 10/22/25 | revised scope, setted up authentication | IC | 35 |
+|8| 10/24/25 | worked on Image picker function (profile) | OC | 120 |
+|8| 10/25/25 | worked on Image picker function (profile) | OC | 120 |
 
 
 
