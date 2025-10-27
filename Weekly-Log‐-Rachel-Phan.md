@@ -40,6 +40,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/21/25 |Reintegrated & adjusted in-depth authentication with the develop branch + adjusted Booking, Service serializers + added map to directions + added & performed tests | OC | 240 |
 |8| 10/22/25 | Fixed myBookings to display the associated image with the service by adjusting BookingSerializer | OC | 60 |
 |8| 10/22/25 | Helped team pull my merge and adjust settings.py + Assigned new tasks | IC | 30 |
+|8| 10/26/25 | Review imaged picker for profile and Calendar | OC | 30 |
 
 
 
