@@ -46,6 +46,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/21/25  | reviewed new components added for Maps and My Bookings | OC | 30 |
 |8| 10/22/25  | refined that calendar component in BookingAppointment, AddServices, EditServices screens | OC | 60 |
 |8| 10/23/25  | worked on two tabs for MyBookings: client bookings and my own bookings | OC | 60 |
+|9| 10/27/25  | updated /services API to send correct local wall-clock times | OC | 60 |
+
 
 
 
