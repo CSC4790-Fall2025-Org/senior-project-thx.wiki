@@ -1,5 +1,9 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|9| 10/27/25 | demo to buddy team, discuss progress on sprint 8 tasks | IC | 40 |
+|8| 10/26/25 | continuing backend code for saved services- serializers, views, urls | OC | 90 |
+|8| 10/24/25 | doing User/Service backend code for saved services | IC | 45 |
+|8| 10/23/25 | working on SavedServices/ServiceDetails frontend | OC | 45 |
 |8| 10/22/25 | fixing errors from merging new PR, redoing local backend setup | OC | 40 |
 |8| 10/22/25 | revising scope, assigning new tasks, pulling Rachel PR | IC | 40 |
 |8| 10/20/25 | helping troubleshoot Rachel PR/GitHub issues | OC | 30 |
