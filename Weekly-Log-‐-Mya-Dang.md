@@ -48,6 +48,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/23/25  | worked on two tabs for MyBookings: client bookings and my own bookings | OC | 60 |
 |8| 10/24/25  | weekly meeting: demo from each member and peer feedback | OC | 60 |
 |9| 10/27/25  | updated /services API to send correct local wall-clock times | OC | 60 |
+|9| 10/28/25  | updated appointment slot picker to see that past dates cannot be selected | OC | 30 |
+
 
 
 
