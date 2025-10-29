@@ -25,6 +25,10 @@ This document details the types of tests conducted for our application.
 | 10/27/2025 | Fail | Incorrect booking time from what the service provider had created |
 | 10/28/2025 | Pass |  |
 
+**Test Scenario: User can list a service**
+| Test Date | Pass/Fail | Notes |
+|--------------|------------|------------|
+| 10/20/2025 | Pass |  |
 
 **Test Scenario: Display accurate location in maps**
 | Test Date | Pass/Fail | Notes |
