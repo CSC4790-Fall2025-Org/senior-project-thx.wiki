@@ -38,6 +38,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/22/25 | revised scope, setted up authentication | IC | 35 |
 |8| 10/24/25 | worked on Image picker function (profile) | OC | 120 |
 |8| 10/25/25 | worked on Image picker function (profile) | OC | 120 |
+|9| 10/27/25 | fixing bugs on Image picker function (profile) | IC | 50 |
+|9| 10/29/25 | fixing bugs on Image picker function (profile) | IC | 50 |
+
 
 
 
