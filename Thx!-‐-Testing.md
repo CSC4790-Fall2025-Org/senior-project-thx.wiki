@@ -21,9 +21,20 @@ This document details the types of tests conducted for our application.
 **Test Scenario: User can book service**
 | Test Date | Pass/Fail | Notes |
 |--------------|------------|------------|
-| 10/20/2025 | Fail | Incorrect booking time |
+| 10/20/2025 | Fail | Incorrect booking time from what the service provider had created |
+| 10/27/2025 | Fail | Incorrect booking time from what the service provider had created |
+| 10/28/2025 | Pass |  |
+
 
 **Test Scenario: Display accurate location in maps**
 | Test Date | Pass/Fail | Notes |
 |--------------|------------|------------|
-| 10/21/2025 | Fail | Only if service provider did not type the exact location |
+| 10/21/2025 | Fail | Only if the service provider did not type the exact location |
+| 10/29/2025 | Pass | Added a dropdown of all locations on campus |
+
+**Test Scenario: Upload and display profile picture**
+| Test Date | Pass/Fail | Notes |
+|--------------|------------|------------|
+| 10/27/2025 | Pass | |
+| 10/28/2025 | Fail | if try to upload a different image, it saves the image but gives a warning |
+
