@@ -43,6 +43,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/26/25 | Review imaged picker for profile and Calendar | OC | 30 |
 |9| 10/27/25 | Met with buddy team and discussed what to fix  | IC | 45 |
 |9| 10/28/25 | Added the dropdown options of locations, removed backend dependency on hardcoded material, added a Logout button, reviewed the updated myBookings screen| OC | 75 |
+|9| 10/29/25 | Discuessed bugs & fixes with team + worked on fixing Home frontend | IC & OC | 60 |
+
 
 
 
