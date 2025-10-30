@@ -41,4 +41,6 @@ This document details the types of tests conducted for our application.
 |--------------|------------|------------|
 | 10/27/2025 | Pass | |
 | 10/28/2025 | Fail | if try to upload a different image, it saves the image but gives a warning |
+| 10/29/2025 | Pass | fixed so uploading image works after logging into existing user |
+
 
