@@ -63,3 +63,15 @@ All team meetings will be recorded here, including key details, location, attend
 - Finished Release 2 demo presentation
 - Discussed Release 3 goals and priorities
 - Discussed and worked on back-end connection (database/user authentication)
+
+## 📅 Meeting 6 – Release 3 Progress
+
+**Date:** Friday, 10/31/2025  
+**Time:** 60 min  
+**Location:** Corr Lounge   
+**Attendees:** Abby, Allyssa, Mya, Rachel (everyone)
+
+**Discussion Summary:**
+- Discussed individual Sprint 9 progress
+- Decided on Sprint 10 tasks for each member
+- Assigned each member's alpha tester
