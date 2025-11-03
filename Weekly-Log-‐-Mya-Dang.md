@@ -51,8 +51,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/28/25  | updated appointment slot picker to see that past dates cannot be selected | OC | 30 |
 |9| 10/29/25  | worked on the API documentation | OC | 30 |
 |9| 10/31/25  | weekly meeting: demo current progress and worked on test scenarios | OC | 60 |
-- main database so that all users on different devices can see each other's services
-- my bookings: can delete appointment and look at appointment details
+|9| 11/2/25  | worked on global database - postgresql (aws) - to connect all users | OC | 60 |
 
 
 
