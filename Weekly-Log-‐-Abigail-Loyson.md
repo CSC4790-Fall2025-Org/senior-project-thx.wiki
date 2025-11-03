@@ -1,5 +1,12 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|10| 11/3/25 | discussing poster ideas | IC | 15 |
+|9| 11/2/25 | fixing error in navigation to ServiceDetails from SavedServices | OC | 40 |
+|9| 10/31/25 | held group meeting 6 | OC | 60 |
+|9| 10/31/25 | reverting to original service component after team discussion | IC | 40 |
+|9| 10/30/25 | making new saved service component + implementing delete function | OC | 90 |
+|9| 10/29/25 | working on code, discussing problems | IC | 40 |
+|9| 10/28/25 | connecting frontend to SavedService backend | OC | 120 |
 |9| 10/27/25 | demo to buddy team, discuss progress on sprint 8 tasks | IC | 40 |
 |8| 10/26/25 | continuing backend code for saved services- serializers, views, urls | OC | 90 |
 |8| 10/24/25 | doing User/Service backend code for saved services | IC | 45 |
