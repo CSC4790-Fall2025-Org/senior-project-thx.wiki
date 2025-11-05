@@ -1,5 +1,7 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|10| 11/4/25 | finishing code + fixing bugs with SavedServices | OC | 120 |
+|10| 11/3/25 | fixing merge conflicts + bugs after merging dev onto local | OC | 120 |
 |10| 11/3/25 | discussing poster ideas | IC | 15 |
 |9| 11/2/25 | fixing error in navigation to ServiceDetails from SavedServices | OC | 40 |
 |9| 10/31/25 | held group meeting 6 | OC | 60 |
