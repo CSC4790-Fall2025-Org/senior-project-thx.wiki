@@ -43,7 +43,12 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/26/25 | Review imaged picker for profile and Calendar | OC | 30 |
 |9| 10/27/25 | Met with buddy team and discussed what to fix  | IC | 45 |
 |9| 10/28/25 | Added the dropdown options of locations, removed backend dependency on hardcoded material, added a Logout button, reviewed the updated myBookings screen| OC | 75 |
-|9| 10/29/25 | Discuessed bugs & fixes with team + worked on fixing Home frontend | IC & OC | 60 |
+|9| 10/29/25 | Discussed bugs & fixes with team + worked on fixing Home frontend | IC & OC | 60 |
+|9| 10/31/25 | Discussed next sprint's task and restricted to Villanova's domain for registration  | IC & OC | 60 |
+|10| 11/3/25 | Fixed the datetimepicker to display the time options | IC | 20 |
+|10| 11/5/25 | Checked and tested savedServices bug  | OC | 60 |
+
+
 
 
 
