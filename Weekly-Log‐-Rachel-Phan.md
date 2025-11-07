@@ -47,7 +47,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/31/25 | Discussed next sprint's task and restricted to Villanova's domain for registration  | IC & OC | 60 |
 |10| 11/3/25 | Fixed the datetimepicker to display the time options + looked over savedService | IC & OC| 75 |
 |10| 11/5/25 | Checked and tested savedServices bug  | IC | 10 |
-
+|10| 11/7/25 | Fixed front end aesthetics and for everything to appear proportionally across all mobile devices + added a pop up of client details in MyBookings | IC & OC | 300 |
 
 
 
