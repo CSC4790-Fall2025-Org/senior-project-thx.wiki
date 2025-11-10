@@ -46,6 +46,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/5/25 | brainstormed poster ideas | IC | 50 |
 |10| 11/5/25 | brainstormed/drafted poster ideas, fixed profile bugs | OC | 120 |
 |10| 11/6/25 | fixed profile bugs | OC | 60 |
+|11| 11/10/25 | discussed sprint 11 goals, splitted up poster responsibilities | IC | 50 |
+|11| 11/10/25 | fixed profile bugs | OC | 50 |
+
 
 
 
