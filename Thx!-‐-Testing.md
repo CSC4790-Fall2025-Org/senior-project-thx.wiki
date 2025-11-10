@@ -36,6 +36,13 @@ This document details the types of tests conducted for our application.
 | 10/21/2025 | Fail | Only if the service provider did not type the exact location |
 | 10/29/2025 | Pass | Added a dropdown of all locations on campus |
 
+**Test Scenario: Saved Services**
+| Test Date | Pass/Fail | Notes |
+|--------------|------------|------------|
+| 11/4/2025 | Fail | Saved, but the heart isn't consistent in showing it saved (filled out heart icon showing empty) |
+| 11/5/2025 | Pass | Filled out heart is showing after the screen is switched |
+| 11/10/2025 | Fail | Saved, but the heart isn't consistent in showing it saved (filled out heart icon showing empty) |
+
 **Test Scenario: Upload and display profile picture**
 | Test Date | Pass/Fail | Notes |
 |--------------|------------|------------|
