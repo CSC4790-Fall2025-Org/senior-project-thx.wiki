@@ -42,6 +42,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/29/25 | fixing bugs on Image picker function (profile) | IC | 50 |
 |9| 10/31/25 | changed Share -> Contact function in ServiceDetails, discussed testing details | IC | 50 |
 |9| 10/31/25 | changed Share -> Contact function in ServiceDetails | OC | 100 |
+|10| 11/3/25 | planned scope for rest of Release 3, fixed profile bugs | OC | 50 |
+|10| 11/5/25 | brainstormed poster ideas | IC | 50 |
+|10| 11/5/25 | brainstormed/drafted poster ideas, fixed profile bugs | OC | 120 |
+|10| 11/6/25 | fixed profile bugs | OC | 60 |
+
 
 
 
