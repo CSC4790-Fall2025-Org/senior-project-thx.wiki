@@ -52,6 +52,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/29/25  | worked on the API documentation | OC | 30 |
 |9| 10/31/25  | weekly meeting: demo current progress and worked on test scenarios | OC | 60 |
 |9| 11/2/25  | worked on global database - postgresql (aws) - to connect all users | OC | 60 |
+|10| 11/3/25  | global database fix | OC | 60 |
+|10| 11/9/25  | global database fix | OC | 60 |
+|11| 11/10/25  | full app demo + refinement suggestions | IC | 30 |
+
+
 
 
 
