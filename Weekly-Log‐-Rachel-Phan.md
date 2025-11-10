@@ -48,6 +48,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/3/25 | Fixed the datetimepicker to display the time options + looked over savedService | IC & OC| 75 |
 |10| 11/5/25 | Checked and tested savedServices bug  | IC | 10 |
 |10| 11/7/25 | Fixed front end aesthetics and for everything to appear proportionally across all mobile devices + added a pop up of client details in MyBookings | IC & OC | 300 |
+|11| 11/10/25 | Added client details in MyBookings' Client Bookings tab + Fixed delete feature for My Bookings and Client Bookings | IC & OC | 145 |
 
 
 
