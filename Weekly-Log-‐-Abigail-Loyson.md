@@ -1,5 +1,9 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|10| 11/9/25 | researching feasibility of notification feature | OC | 45 |
+|10| 11/7/25 | reviewing front end bugs | IC | 40 |
+|10| 11/6/25 | attempting to connect to global database via Mya's branch | OC | 60 |
+|10| 11/5/25 | brainstorming poster ideas/sketch | IC | 30 |
 |10| 11/4/25 | finishing code + fixing bugs with SavedServices | OC | 120 |
 |10| 11/3/25 | fixing merge conflicts + bugs after merging dev onto local | OC | 120 |
 |10| 11/3/25 | discussing poster ideas | IC | 15 |
