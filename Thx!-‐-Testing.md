@@ -43,7 +43,7 @@ This document details the types of tests conducted for our application.
 | 11/5/2025 | Pass | Filled out heart is showing after the screen is switched |
 | 11/10/2025 | Fail | Saved, but the heart isn't consistent in showing it saved (filled out heart icon showing empty) |
 
-**Test Scenario: Upload and display profile picture**
+**Test Scenario: Upload and display profile picture and save everything on the profile screen**
 | Test Date | Pass/Fail | Notes |
 |--------------|------------|------------|
 | 10/27/2025 | Pass | |
@@ -51,6 +51,7 @@ This document details the types of tests conducted for our application.
 | 10/29/2025 | Pass | fixed so uploading image works after logging into existing user |
 | 10/31/2025 | Fail | displays but overwrites the entire page (user information is erased) |
 | 11/3/2025 | Fail | displays but overwrites the entire page (user information is erased) |
-
+| 11/11/2025 | Pass | fixed via patch (nothing is overwritten/wiped once pfp is saved) |
+| 11/11/2025 | Fail | Unable to access profile screen after adding a service |
 
 
