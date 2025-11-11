@@ -57,7 +57,7 @@ This document details the types of tests conducted for our application.
 **Test Scenario: Delete bookings (client and user's)**
 | Test Date | Pass/Fail | Notes |
 |--------------|------------|------------|
-| 11/9/2025 | Fail | Deletes but displays error |
+| 11/7/2025 | Fail | Deletes but displays error |
 | 11/10/2025 | Pass | Removed the double call to delete (preventing the error from displaying) |
 
 
