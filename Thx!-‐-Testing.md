@@ -54,4 +54,11 @@ This document details the types of tests conducted for our application.
 | 11/11/2025 | Pass | fixed via patch (nothing is overwritten/wiped once pfp is saved) |
 | 11/11/2025 | Fail | Unable to access profile screen after adding a service |
 
+**Test Scenario: Delete bookings (client and user's)**
+| Test Date | Pass/Fail | Notes |
+|--------------|------------|------------|
+| 11/9/2025 | Fail | Deletes but displays error |
+| 11/10/2025 | Pass | Removed the double call to delete (preventing the error from displaying) |
+
+
 
