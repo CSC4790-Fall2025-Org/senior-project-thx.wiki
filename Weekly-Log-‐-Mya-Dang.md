@@ -55,6 +55,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/3/25  | global database fix | OC | 60 |
 |10| 11/9/25  | global database fix | OC | 60 |
 |11| 11/10/25  | full app demo + refinement suggestions | IC | 30 |
+|11| 11/11/25  | poster draft | OC | 30 |
+|11| 11/12/25  | postgresql database test on other devices | OC | 60 |
+
+
 
 
 
