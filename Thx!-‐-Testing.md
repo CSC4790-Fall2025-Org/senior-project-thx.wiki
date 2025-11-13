@@ -7,16 +7,17 @@ This document details the types of tests conducted for our application.
 | 10/15/2025 | Fail | Token not properly stored, failed to log in after reloading app  |
 | 10/19/2025 | Pass | 200 ok, able to log in with previous credentials when reloading app  |
 
+**Test Scenario: Database updates with each Sign Up**
+| Test Date | Pass/Fail | Notes |
+|--------------|------------|------------|
+| 10/20/2025 | Pass |  |
+
 **Test Scenario: Loading service cards on Home and MyBookings**
 | Test Date | Pass/Fail | Notes |
 |--------------|------------|------------|
 | 10/20/2025 | Fail | showing every detail but the images and provider's name |
 | 10/21/2025 | Pass |  |
-
-**Test Scenario: Database updates with each Sign Up**
-| Test Date | Pass/Fail | Notes |
-|--------------|------------|------------|
-| 10/20/2025 | Pass |  |
+| 11/12/2025 | Fail | service images do not appear |
 
 **Test Scenario: User can book service**
 | Test Date | Pass/Fail | Notes |
@@ -36,9 +37,10 @@ This document details the types of tests conducted for our application.
 | 10/21/2025 | Fail | Only if the service provider did not type the exact location |
 | 10/29/2025 | Pass | Added a dropdown of all locations on campus |
 
-**Test Scenario: Saved Services**
+**Test Scenario: User can save a service**
 | Test Date | Pass/Fail | Notes |
 |--------------|------------|------------|
+| 10/29/2025 | Fail | Icon changes, but not adding service correctly to page |
 | 11/4/2025 | Fail | Saved, but the heart isn't consistent in showing it saved (filled out heart icon showing empty) |
 | 11/5/2025 | Pass | Filled out heart is showing after the screen is switched |
 | 11/10/2025 | Fail | Saved, but the heart isn't consistent in showing it saved (filled out heart icon showing empty) |
