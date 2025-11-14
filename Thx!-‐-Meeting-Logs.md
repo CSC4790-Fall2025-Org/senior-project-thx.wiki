@@ -75,3 +75,15 @@ All team meetings will be recorded here, including key details, location, attend
 - Discussed individual Sprint 9 progress
 - Decided on Sprint 10 tasks for each member
 - Assigned each member's alpha tester
+
+## 📅 Meeting 7 – Release 3 Finalizations
+
+**Date:** Friday, 11/14/2025  
+**Time:** 60 min  
+**Location:** Connelly Center  
+**Attendees:** Abby, Allyssa, Mya, Rachel (everyone)
+
+**Discussion Summary:**
+- Discussing necessary bug fixes and feature implementations for Release 3
+- Finalizing edits wiki documentation/submission artifacts
+- Discussing poster layout and essential parts to be included
