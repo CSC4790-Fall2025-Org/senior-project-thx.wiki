@@ -48,6 +48,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/6/25 | fixed profile bugs | OC | 60 |
 |11| 11/10/25 | discussed sprint 11 goals, splitted up poster responsibilities | IC | 50 |
 |11| 11/10/25 | fixed profile bugs | OC | 50 |
+|11| 11/12/25 | fixed profile bugs | IC | 50 |
+|11| 11/12/25 | fixed profile bugs | IC | 50 |
+|11| 11/12/25 | weekly meeting, discussed + worked on Sprint 3 presentations | OC | 150 |
+
+
 
 
 
