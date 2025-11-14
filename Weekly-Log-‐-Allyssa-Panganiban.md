@@ -50,7 +50,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/10/25 | fixed profile bugs | OC | 50 |
 |11| 11/12/25 | fixed profile bugs | IC | 50 |
 |11| 11/12/25 | fixed profile bugs | IC | 50 |
-|11| 11/12/25 | weekly meeting, discussed + worked on Sprint 3 presentations | OC | 150 |
+|11| 11/13/25 | facilitating alpha testing! | OC | 30 |
+|11| 11/14/25 | weekly meeting, discussed + worked on Sprint 3 presentations | OC | 150 |
 
 
 
