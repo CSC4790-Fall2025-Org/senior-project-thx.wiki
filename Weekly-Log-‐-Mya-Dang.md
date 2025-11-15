@@ -62,6 +62,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/13/25  | release 3 presentation draft | OC | 30 |
 |11| 11/14/25  | full app demo + poster & presentation draft | IC | 50 |
 |11| 11/14/25  | weekly meeting: test scenarios & alpha testing documentation | OC | 60 |
+|11| 11/15/25  | release 3 presentation + poster draft | OC | 60 |
+
 
 
 
