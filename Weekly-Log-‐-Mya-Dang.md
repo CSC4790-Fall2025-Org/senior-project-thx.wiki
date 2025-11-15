@@ -57,9 +57,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/10/25  | full app demo + refinement suggestions | IC | 30 |
 |11| 11/11/25  | installation documentation for global database | OC | 30 |
 |11| 11/12/25  | poster + release 3 presentation draft | IC | 50 |
-|11| 11/12/25  | postgresql database test on other devices | OC | 60 |
 |11| 11/13/25  | alpha testing with 2 testers | OC | 60 |
-|11| 11/13/25  | release 3 presentation draft | OC | 30 |
 |11| 11/14/25  | full app demo + poster & presentation draft | IC | 50 |
 |11| 11/14/25  | weekly meeting: test scenarios & alpha testing documentation | OC | 60 |
 |11| 11/15/25  | release 3 presentation + poster draft | OC | 60 |
