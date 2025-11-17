@@ -1,5 +1,13 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|11| 11/16/25 | doing small wiki documentation, rehearsing demo, finishing poster draft | OC | 60 |
+|11| 11/15/25 | finishing notification display code, working on slides | OC | 40 |
+|11| 11/14/25 | held group meeting 7, doing wiki documentation | OC | 90 |
+|11| 11/14/25 | working on poster + presentation slides | IC | 45 |
+|11| 11/13/25 | continuing notification code | OC | 60 |
+|11| 11/12/25 | meeting with alpha tester, starting notification backend logic | OC | 100 |
+|11| 11/12/25 | helping team with global database, poster + presentation planning | IC | 45 |
+|11| 11/10/25 | troubleshooting global database, planning sprint | IC | 45 |
 |10| 11/9/25 | researching feasibility of notification feature | OC | 45 |
 |10| 11/7/25 | reviewing front end bugs | IC | 40 |
 |10| 11/6/25 | attempting to connect to global database via Mya's branch | OC | 60 |
