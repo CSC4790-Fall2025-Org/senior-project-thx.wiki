@@ -1,6 +1,6 @@
 # Alpha Test Results – *Thx!*
 
-As part of our Release 2, we conducted alpha testing with several technical and non-technical users to gather feedback on usability, functionality, and design. This document outlines who our testers were, how long they tested the app, what they discovered, and how we plan to respond before the final release.
+As part of our Release 2, we conducted alpha testing with 6 users, several technical and non-technical, to gather feedback on usability, functionality, and design. This document outlines who our testers were, how long they tested the app, what they discovered, and how we plan to respond before the final release.
 
 ---
 
