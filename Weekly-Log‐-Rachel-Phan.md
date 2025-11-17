@@ -49,6 +49,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/5/25 | Checked and tested savedServices bug  | IC | 10 |
 |10| 11/7/25 | Fixed front end aesthetics and for everything to appear proportionally across all mobile devices + added a pop up of client details in MyBookings | IC & OC | 300 |
 |11| 11/10/25 | Added client details in MyBookings' Client Bookings tab + Fixed delete feature for My Bookings and Client Bookings | IC & OC | 145 |
+|11| 11/13/25 | Alpha testing with one tester + documentation | OC | 30 |
+|11| 11/14/25 | Had a weekly meeting + worked on global media storage + poster |IC & OC | 330 |
+|11| 11/16/25 | Worked on poster + release 3 presentation | OC | 60 |
 
 
 
