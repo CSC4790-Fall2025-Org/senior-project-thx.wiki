@@ -62,6 +62,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/14/25  | weekly meeting: test scenarios & alpha testing documentation | OC | 60 |
 |11| 11/15/25  | release 3 presentation + poster draft | OC | 60 |
 |11| 11/16/25  | release 3 presentation + poster draft | OC | 60 |
+|12| 11/17/25  | software application architecture | OC | 30 |
+|12| 11/18/25  | final report: scope refinement & implementation challenges | OC | 60 |
+|12| 11/19/25  | software application architecture + lightning talk slides | IC | 50 |
+
+
 
 
 
