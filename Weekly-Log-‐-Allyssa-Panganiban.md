@@ -53,7 +53,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/14/25 | fixed profile bugs | IC | 50 |
 |11| 11/14/25 | weekly meeting, discussed + worked on Sprint 3 presentations | OC | 150 |
 |11| 11/19/25 | Sprint 3 presentations | IC | 50 |
-|11| 11/19/25 | discussed final release priorities + worked on lightning talk slides | OC | 150 |
+|?| 11/19/25 | discussed final release priorities + worked on lightning talk slides | IC | 50 |
 
 
 
