@@ -52,6 +52,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/13/25 | Alpha testing with one tester + documentation | OC | 30 |
 |11| 11/14/25 | Had a weekly meeting + worked on global media storage + poster |IC & OC | 330 |
 |11| 11/16/25 | Worked on poster + release 3 presentation | OC | 60 |
+|12| 11/17/25 | Release 3 presentation + Worked on final release poster + presentation | IC & OC | 45 |
+|12| 11/19/25 | Delegated final report tasks + Added custom Alert messages accordingly: Login, Register, Booking Deletion + Adjusted code based on tester feedback: "Other" category, Enlarged navbar + bookButton | IC & OC | 120 |
+
 
 
 
