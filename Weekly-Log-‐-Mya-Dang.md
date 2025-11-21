@@ -65,6 +65,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |12| 11/17/25  | software application architecture | OC | 30 |
 |12| 11/18/25  | final report: scope refinement & implementation challenges | OC | 60 |
 |12| 11/19/25  | software application architecture + lightning talk slides | IC | 50 |
+|12| 11/20/25  | fix bug on preserving booking details when editing services availability | OC | 60 |
+
 
 
 
