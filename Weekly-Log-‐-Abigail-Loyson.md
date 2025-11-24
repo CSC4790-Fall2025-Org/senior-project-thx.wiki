@@ -1,5 +1,10 @@
 Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- | ------------- |------------- | ------------- |
+|12| 11/22/25 | fixing notification refresh bug, adding deletion | IC | 40 |
+|12| 11/21/25 | finishing poster, working on lightning talk slides | IC | 40 |
+|12| 11/20/25 | reviewing poster design elements | OC | 30 |
+|12| 11/19/25 | working on poster content | IC | 40 |
+|12| 11/17/25 | gave demo 3 presentation | IC | 7 |
 |11| 11/16/25 | doing small wiki documentation, rehearsing demo, finishing poster draft | OC | 60 |
 |11| 11/15/25 | finishing notification display code, working on slides | OC | 40 |
 |11| 11/14/25 | held group meeting 7, doing wiki documentation | OC | 90 |
