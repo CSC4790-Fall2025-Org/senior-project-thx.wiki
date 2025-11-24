@@ -20,6 +20,7 @@ This document details the types of tests conducted for our application.
 | 10/20/2025 | Fail | showing every detail but the images and provider's name |
 | 10/21/2025 | Pass |  |
 | 11/12/2025 | Fail | service images do not appear |
+| 11/24/2025 | Pass | Host on the same machine for local media storage |
 
 **Test Scenario: User can book service**
 | Test Date | Pass/Fail | Notes |
