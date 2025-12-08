@@ -24,6 +24,19 @@ https://github.com/orgs/CSC4790-Fall2025-Org/projects/16
 ## 1.5 Final Demo Video – Link to OneDrive folder that contains your video 
 
 # 2. Requirements  
+| User Story | Status |
+|------------|--------|
+| As a budget-conscious student, I want to browse peer-offered services on campus, so that I can find affordable options for things like haircuts, tutoring, nails, and other everyday needs. **(Shallow Trench)** | Completed |
+| As a student looking to refine their skills, I want to offer my services through a platform, so that I can gain real-world experience and confidence working with actual clients. | Completed |
+| As an on-campus student who doesn’t have any way to commute, I want to find services within walking distance, so that I can save time and still access what I need. | Completed |
+| As a student with limited funds but useful skills, I want to quickly monetize small tasks so that I can trade my time and effort for income. | Completed |
+| As a student looking for only haircuts, I want to filter providers by service category, so that I don’t have to search through irrelevant listings. | Completed |
+| As a student who struggles to find clients, I want to be able to customize the appearance of my listings, so that my service stands out. | Completed |
+| As a student provider who has many clients, I want to be able to message others within the app, so that I can manage communications about bookings directly. | Removed |
+| As a student who needs services done by certain deadlines, I want the app to have 99.99% uptime, so that I can always book and manage services whenever I need them. | Deferred |
+| As a [University] student, I want the platform to verify that only enrolled students can access it, so that I feel safe offering and booking services within my campus community. | Completed |
+| As a student using the app, I want my appointment details and booking history to remain private and protected, so that I can trust the platform with my personal information. | Completed |
+| As a system administrator, I want the app to support thousands of concurrent users, so that the experience remains smooth as the student community expands. | Deferred |
 
 # 3. Scope Adjustments
 
