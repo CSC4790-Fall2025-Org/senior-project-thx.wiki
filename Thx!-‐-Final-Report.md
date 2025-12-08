@@ -9,3 +9,52 @@
 ## 1.4 Project Management – Link to GitHub Project or Trello board.  
 
 ## 1.5 Final Demo Video – Link to OneDrive folder that contains your video 
+
+
+# 3. Scope Adjustments - Mya 
+
+In the first release, we shifted from using Firebase to a Django-based local database, which reshaped how we handled data storage and backend logic. In the second release, we narrowed the feature set by removing price-based filtering and built-in messaging, limiting user authentication to Villanova emails, and moving the review rating system logic out of scope. By the third release, our focus shifted toward enhancing functionality and clarity for users, leading to the addition of navigation to provider using Maps, a provider/client contact information module, and a redesigned design that split My Bookings screen into separate tabs for user bookings and client bookings. In the final release, we introduced a notifications system to improve communication and keep users updated on booking activity.  
+
+# 4. Risks  
+
+https://github.com/CSC4790-Fall2025-Org/senior-project-thx/wiki/Thx!-%E2%80%90-Competitive-Analysis,-Feasibility,-and-Risk-Plan  
+
+# 6. Implementation - Mya 
+
+## 6.1 Development Environment  
+
+https://github.com/CSC4790-Fall2025-Org/senior-project-thx/wiki/Thx!-%E2%80%90-Tech-Stacks 
+
+ 
+
+## 6.2 Implementation Challenges  
+
+Ensuring the UI displayed consistently across different screen sizes was a major challenge in the React Native front end development process. We learned various techniques for responsive design and layout synchronization to ensure a uniform user experience on all devices. Additionally, connecting our Django backend to the screens in React Native was entirely new to our team. We had to understand what configuration changes were needed in both backend and frontend environments. This included learning how to correctly use and update IP addresses in local settings to ensure successful communication between two environments. 
+
+We then realized that relying on local data made the app impractical for multi-device usage. After researching global database solutions, we selected Neon's free PostgreSQL hosting. Implementing this required updating environment variables via .env files and modifying various settings. This transition also introduced new dependencies, such as the need to handle images without relying on local storage and reconsidering how notifications were managed, which required additional updates across the application. 
+
+## 6.3 Code Samples  
+
+Link to two or more small code snippets for key aspects of your project. Ones that show how you resolved the challenges in 6.2 are particularly relevant. These may be sections of a file or a particular commit. You may also just copy in the code section (be sure to format it using the “triple backtick”).  
+
+### Frontend Refinement: 
+
+https://github.com/CSC4790-Fall2025-Org/senior-project-thx/pull/117 
+
+
+### Implementation of PostgreSQL database PR: 
+
+https://github.com/CSC4790-Fall2025-Org/senior-project-thx/pull/113/commits/407a9fe994ba12879373ca0e6f1be3c664f1037e 
+
+
+### Implementation of Notifications PR: 
+
+https://github.com/CSC4790-Fall2025-Org/senior-project-thx/pull/126 
+
+ 
+
+## 6.4 User Interface  
+<img width="647" height="436" alt="Booking Flow" src="https://github.com/user-attachments/assets/60199c07-255d-4fab-836f-66b1ad60349f" />
+<img width="641" height="440" alt="Service Flow" src="https://github.com/user-attachments/assets/929c8858-611a-4676-8739-d8f2b16950c7" />
+
+
