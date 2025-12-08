@@ -57,6 +57,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |12| 11/19/25 | discussed final release priorities + worked on lightning talk slides | IC | 50 |
 |12| 11/21/25 | worked on lightning talk slides + poster | IC | 50 |
 |12| 11/30/25 | worked on lightning talk slides + poster | OC | 30 |
+|13| 12/1/25 | worked on lightning talk slides + poster | IC | 30 |
+|13| 12/3/25 | practiced lightning talk | IC | 5 |
+|13| 12/4/25 | practiced lightning talk | OC | 20 |
+
+
 
 
 
