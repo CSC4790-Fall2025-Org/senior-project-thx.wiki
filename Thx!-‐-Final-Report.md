@@ -2,7 +2,7 @@
 
 ## 1.1 Final Abstract with Project Title and Team Member Names
 
-**Mya Dang, Abigail Loyson, Allyssa Panganiban, Rachel Phan **
+Mya Dang, Abigail Loyson, Allyssa Panganiban, Rachel Phan
 
  
 Thx! is a mobile app where students can list, discover, and book services offered by their peers on campus, from haircuts, nail appointments, tailoring, and more. 
