@@ -1,7 +1,7 @@
 # 1. Final Artifact links  
 
 ## 1.1 Final Abstract with Project Title and Team Member Names
-hx! 
+Thx! 
 
 
 Mya Dang, Abigail Loyson, Allyssa Panganiban, Rachel Phan 
