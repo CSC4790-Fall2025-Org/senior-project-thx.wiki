@@ -56,7 +56,7 @@ https://github.com/CSC4790-Fall2025-Org/senior-project-thx/pull/126
 <img width="647" height="436" alt="Booking Flow" src="https://github.com/user-attachments/assets/60199c07-255d-4fab-836f-66b1ad60349f" />
 <img width="641" height="440" alt="Service Flow" src="https://github.com/user-attachments/assets/929c8858-611a-4676-8739-d8f2b16950c7" />
 
-# 7. Testing – Rachel
+# 7. Testing
 
 ## 7.1 Test Scenarios  
 
