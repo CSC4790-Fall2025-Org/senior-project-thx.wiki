@@ -25,6 +25,7 @@ https://github.com/orgs/CSC4790-Fall2025-Org/projects/16
 
 ## 1.5 Final Demo Video – Link to OneDrive folder that contains your video 
 
+# 2. Requirements  
 
 # 3. Scope Adjustments
 
@@ -33,6 +34,16 @@ In the first release, we shifted from using Firebase to a Django-based local dat
 # 4. Risks  
 
 https://github.com/CSC4790-Fall2025-Org/senior-project-thx/wiki/Thx!-%E2%80%90-Competitive-Analysis,-Feasibility,-and-Risk-Plan  
+
+# 5. Design
+
+## 5.1 Design Narrative 
+
+We have updated the project’s marketecture to feature the PostgreSQL logo, as we switched from Django’s local SQL database to a global PostgreSQL database. The center “star” includes icons to represent the app’s core functions, with the addition of the heart to signify saving services after its implementation in Release 3. For the sake of the poster, we also created another design diagram to show the relationships between app elements more explicitly.  
+
+## 5.2 Design Diagram(s)  
+
+
 
 # 6. Implementation 
 
