@@ -11,7 +11,7 @@
 ## 1.5 Final Demo Video – Link to OneDrive folder that contains your video 
 
 
-# 3. Scope Adjustments - Mya 
+# 3. Scope Adjustments
 
 In the first release, we shifted from using Firebase to a Django-based local database, which reshaped how we handled data storage and backend logic. In the second release, we narrowed the feature set by removing price-based filtering and built-in messaging, limiting user authentication to Villanova emails, and moving the review rating system logic out of scope. By the third release, our focus shifted toward enhancing functionality and clarity for users, leading to the addition of navigation to provider using Maps, a provider/client contact information module, and a redesigned design that split My Bookings screen into separate tabs for user bookings and client bookings. In the final release, we introduced a notifications system to improve communication and keep users updated on booking activity.  
 
@@ -19,13 +19,12 @@ In the first release, we shifted from using Firebase to a Django-based local dat
 
 https://github.com/CSC4790-Fall2025-Org/senior-project-thx/wiki/Thx!-%E2%80%90-Competitive-Analysis,-Feasibility,-and-Risk-Plan  
 
-# 6. Implementation - Mya 
+# 6. Implementation 
 
 ## 6.1 Development Environment  
 
 https://github.com/CSC4790-Fall2025-Org/senior-project-thx/wiki/Thx!-%E2%80%90-Tech-Stacks 
 
- 
 
 ## 6.2 Implementation Challenges  
 
@@ -57,4 +56,49 @@ https://github.com/CSC4790-Fall2025-Org/senior-project-thx/pull/126
 <img width="647" height="436" alt="Booking Flow" src="https://github.com/user-attachments/assets/60199c07-255d-4fab-836f-66b1ad60349f" />
 <img width="641" height="440" alt="Service Flow" src="https://github.com/user-attachments/assets/929c8858-611a-4676-8739-d8f2b16950c7" />
 
+# 7. Testing – Rachel
+
+## 7.1 Test Scenarios  
+
+https://github.com/CSC4790-Fall2025-Org/senior-project-thx/wiki/Thx!-%E2%80%90-Testing 
+
+## 7.2 Alpha Test Results  
+
+https://github.com/CSC4790-Fall2025-Org/senior-project-thx/wiki/Thx!-%E2%80%90-Alpha-Testing-Results 
+
+## 7.3 Known Issues  
+
+### Non-local images will not be displayed (must run app on the same local machine for the image to show) 
+
+https://github.com/CSC4790-Fall2025-Org/senior-project-thx/issues/128 
+
+### Authentication token expiration (kicks user out of their account after a duration of time) 
+
+https://github.com/CSC4790-Fall2025-Org/senior-project-thx/issues/137  
+
+# 8. Future Plans for the Project
+
+While we don’t have immediate plans to continue Thx! after this course, we’re open to potentially evolving it into a hobby project and, if feasible, deploying it to the market in the future. Continuing development would give us the opportunity to learn more about containerization and how to use CI/CD tools in practice. 
+
+We give full permission for future Senior Projects students to build upon Thx! as long as they request and receive permission from the current team. We’re excited about the possibility of seeing this platform grow and evolve beyond our original scope. 
+
+# 9. Project Retrospective
+
+## 9.1 Reflection 
+
+Across all sprints this semester, our project went well as we divided the workload effectively and ensured that each person had clear responsibilities. This made it much easier for everything to come together smoothly when merging individual contributions. Strong communication was another major success for us. We made sure to consistently share updates, ask questions, and offer feedback, which kept the team aligned and prevented misunderstandings. Overall, our collaboration and organization allowed the project to progress very efficiently. 
+
+For a future project, we could improve by spending more time researching and selecting our tech stake early on to avoid uncertainty and rework later. We would also benefit from using our Kanban board more consistently and effectively to stay organized and better visualize our progress. We would also want to strengthen our Git skills, especially around resolving conflicts, to help prevent stressful moments and ensure smoother collaboration throughout development process. 
+
+One key lesson we will carry forward is the importance of early planning, whether it's choosing technologies, outlining tasks, or understanding project expectations. We also learned how essential clear and frequent communication is for keeping a team aligned and motivated. Finally, this experience reinforced the value of adaptability as we want to be open to feedback, adjust approaches when needed, and support each other through challenges. 
+
+## 9.2 Curriculum 
+
+CSC 4700 was especially helpful for our project, as topics such as requirements gathering, user stories, UI/UX design tools, and the overall software development life cycle directly supported our workflow. CSC 5930 (Full Stack Dev) was also valuable, particularly in strengthening our understanding of JSX and CSS. For future senior projects, it would be beneficial if we got to practice more with unit testing, backend-frontend integration, and deployment processes, as these areas are very important in real-world development but can be challenging without structured guidance. 
+
+## 9.3 Advice 
+
+For future seniors, our biggest advice is to prepare yourself mentally for a long-term project and choose a topic that you are genuinely passionate about. When you truly care about what you're building, it becomes much easier to stay engaged and motivated to do research, resolve problems, and keep pushing forward. Combine that with the right mindset and a supportive team, and your project can become an experience that is not only successful but also enjoyable and fulfilling. 
+
+ 
 
