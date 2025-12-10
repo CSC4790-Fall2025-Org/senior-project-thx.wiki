@@ -22,6 +22,7 @@ No matter the service provided, Thx! helps handle everything up to that final ex
 [Kanban Board](https://github.com/orgs/CSC4790-Fall2025-Org/projects/16)
 
 ## 1.5 Final Demo Video – Link to OneDrive folder that contains your video 
+[Final Demo Video](https://villanova-my.sharepoint.com/:v:/g/personal/rphan01_villanova_edu/IQDXlSYaXEX1Q4RMZSpu1fHLAX9PhVvckzkcG0usp3jL7Lw?e=vgPkrf&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 # 2. Requirements  
 
